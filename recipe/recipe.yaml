@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sqladmin
-  version: "0.32.0"
+  version: "0.33.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/sqladmin-${{ version }}.tar.gz
-  sha256: 4433dd89f6442856efa8f1ed1acf4b1b8ba67abe15ca54f9364c043ed301c823
+  sha256: cd6acfbad9a7951114c80fd73bdbc2cf9849d27ae4197e453cfc1c47267367fd
 
 build:
   number: 0
