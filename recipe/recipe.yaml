@@ -31,6 +31,8 @@ requirements:
     - sqlalchemy >=2.0
     # Not listed upstream but needed anyway
     - itsdangerous
+    # From sqlalchemy[asyncio]
+    - greenlet >=1
 
 tests:
   - python:
